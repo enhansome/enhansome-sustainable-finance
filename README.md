@@ -73,16 +73,16 @@ Models of economic networks and platforms supporting economic networks and payme
 
 ### Interledger
 
-* [rafiki](https://github.com/interledger/rafiki) ⭐ 363 | 🐛 54 | 🌐 TypeScript | 📅 2026-12-02 - An open-source, comprehensive Interledger service for wallet providers, enabling them to provide Interledger functionality to their users.
+* [rafiki](https://github.com/interledger/rafiki) ⭐ 363 | 🐛 55 | 🌐 TypeScript | 📅 2026-12-03 - An open-source, comprehensive Interledger service for wallet providers, enabling them to provide Interledger functionality to their users.
 * [interledger-rs](https://github.com/interledger/interledger-rs) ⚠️ Archived - An easy-to-use, high-performance Interledger implementation written in Rust
-* [web-monetization](https://github.com/interledger/web-monetization-extension) ⭐ 153 | 🐛 22 | 🌐 TypeScript | 📅 2026-12-02 - An open-source browser extension that enables Web Monetization.
+* [web-monetization](https://github.com/interledger/web-monetization-extension) ⭐ 153 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-03 - An open-source browser extension that enables Web Monetization.
 
 ## Integrated Assessment Models
 
 Integrated economic models (for macroeconomic scenarios) that integrate aspects of sustainability.
 
 * [pyam](https://github.com/IAMconsortium/pyam) ⭐ 293 | 🐛 111 | 🌐 Python | 📅 2026-12-01 - Analysis & visualization of integrated-assessment and macro-energy scenarios.
-* [premise](https://github.com/polca/premise) ⭐ 193 | 🐛 23 | 🌐 Python | 📅 2026-11-30 - PRospective EnvironMental Impact AsSEssment. Coupling the ecoinvent database with projections from Integrated Assessment Models (IAM).
+* [premise](https://github.com/polca/premise) ⭐ 195 | 🐛 23 | 🌐 Python | 📅 2026-12-02 - PRospective EnvironMental Impact AsSEssment. Coupling the ecoinvent database with projections from Integrated Assessment Models (IAM).
 * [MessageIX](https://github.com/iiasa/message_ix) ⭐ 152 | 🐛 145 | 🌐 Jupyter Notebook | 📅 2026-11-30 - MESSAGEix is a versatile, dynamic, model framework for energy-engineering-economy-environment (E4) systems research.
 * [WorldDynamics.jl](https://github.com/worlddynamics/WorldDynamics.jl) ⭐ 77 | 🐛 24 | 🌐 Julia | 📅 2024-05-25 - An open-source framework written in Julia for global integrated assessment models.
 * [mimi](https://github.com/mimiframework/Mimi.jl) ⭐ 73 | 🐛 79 | 🌐 Julia | 📅 2026-12-01 - Mimi is a Julia package that provides a component model for integrated assessment models.
@@ -122,14 +122,14 @@ Environmentally Extended Input Output Models (EEIO) Frameworks that are supporti
 
 LCA Frameworks (LCA Models or Hybrid LCA-IO Models) that are supporting climate finance through life-cycle analysis of supply chains. NB: LCA Databases are listed separately in the Open Data section.
 
-* [openLCA](https://github.com/GreenDelta/olca-app) ⭐ 273 | 🐛 32 | 🌐 Java | 📅 2026-12-01 - Source code of openLCA
-* [Brightway](https://github.com/brightway-lca/brightway2) ⭐ 147 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2026-11-30 - Brightway2 is a framework for advanced life cycle assessment calculations
+* [openLCA](https://github.com/GreenDelta/olca-app) ⭐ 273 | 🐛 32 | 🌐 Java | 📅 2026-12-03 - Source code of openLCA
+* [Brightway](https://github.com/brightway-lca/brightway2) ⭐ 148 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2026-11-30 - Brightway2 is a framework for advanced life cycle assessment calculations
 * [wurst](https://github.com/polca/wurst) ⭐ 46 | 🐛 3 | 🌐 Python | 📅 2025-11-09 - Code and metadata for linking life cycle assessment databases to other models
 * [Regioinvent](https://github.com/CIRAIG/Regioinvent) ⭐ 28 | 🐛 3 | 🌐 Python | 📅 2026-11-03 - Python class regionalizing processes from the ecoinvent database using trade date from the UN COMTRADE database and common sense
 * [lcopt-dev](https://github.com/pjamesjoyce/lcopt) ⭐ 24 | 🐛 18 | 🌐 JavaScript | 📅 2020-04-02 - Create foreground LCA models via an intuitive user interface and analyse them using Brightway2
 * [ecospold2matrix](https://github.com/majeau-bettez/ecospold2matrix) ⭐ 21 | 🐛 8 | 🌐 Python | 📅 2022-12-16 - Class for recasting Ecospold2 LCA dataset into Leontief matrix representations or Supply and Use Tables
 * [ecospold2matrix](https://github.com/majeau-bettez/ecospold2matrix) ⭐ 21 | 🐛 8 | 🌐 Python | 📅 2022-12-16 - Class for recasting Ecospold2 LCA dataset into Leontief matrix representations or Supply and Use Tables
-* [VoLCA](https://github.com/ccomb/volca) ⭐ 12 | 🐛 5 | 🌐 Haskell | 📅 2026-12-01 - Fast open-source LCA engine with API, Python library, CLI, MCP
+* [VoLCA](https://github.com/ccomb/volca) ⭐ 12 | 🐛 5 | 🌐 Haskell | 📅 2026-12-03 - Fast open-source LCA engine with API, Python library, CLI, MCP
 * [allocation\_construct.py](https://github.com/majeau-bettez/allocation_construct) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2017-03-26 - Python module for lifecycle assessment allocations and input-output constructs
 
 ## Other Carbon Footprint
@@ -138,7 +138,7 @@ Other specific carbon foot-printing methodologies (not EEIO or LCA framework rel
 
 * [Cloud Carbon Footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint) ⭐ 1,054 | 🐛 207 | 🌐 TypeScript | 📅 2026-04-23 - Cloud Carbon Footprint is a tool to estimate energy use (kilowatt-hours) and carbon emissions (metric tons CO2e) from public cloud usage.
 * [OpenClimate](https://github.com/Open-Earth-Foundation/OpenClimate) ⭐ 64 | 🐛 58 | 🌐 TypeScript | 📅 2026-10-24 - A data utility for tracking climate action.
-* [CityCatalyst](https://github.com/Open-Earth-Foundation/CityCatalyst) ⭐ 46 | 🐛 62 | 🌐 TypeScript | 📅 2026-12-01 - Open Source carbon accounting for cities.
+* [CityCatalyst](https://github.com/Open-Earth-Foundation/CityCatalyst) ⭐ 46 | 🐛 78 | 🌐 TypeScript | 📅 2026-12-03 - Open Source carbon accounting for cities.
 * [AWS Sustainability Insights Framework (SIF)](https://github.com/aws-solutions-library-samples/guidance-for-aws-sustainability-insights-framework) ⚠️ Archived - The AWS Sustainability Insights Framework (SIF) offers foundational software components that accelerate the design and implementation of applications to automate carbon footprint tracking.
 * [emission budgets](https://github.com/floriandierickx/emission-budgets) ⭐ 11 | 🐛 7 | 🌐 Python | 📅 2026-04-24 - visualising country-specific carbon budgets
 * [Node Carbon](https://github.com/sumn2u/node-carbon) ⭐ 2 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-12-07 - A Node Package for Measuring Carbon Footprints.
@@ -148,7 +148,7 @@ Other specific carbon foot-printing methodologies (not EEIO or LCA framework rel
 
 Models and Frameworks that indirectly support sustainable finance by helping track *material flows* and advancing the *circular economy*.
 
-* [brightway-lca](https://github.com/brightway-lca/brightway2) ⭐ 147 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2026-11-30 - Brightway2 is a framework for advanced life cycle assessment calculations.
+* [brightway-lca](https://github.com/brightway-lca/brightway2) ⭐ 148 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2026-11-30 - Brightway2 is a framework for advanced life cycle assessment calculations.
 * [ODYM](https://github.com/IndEcol/ODYM) ⭐ 107 | 🐛 7 | 🌐 Python | 📅 2025-09-26 - Open Dynamic Material Systems Model.
 * [PV ICE](https://github.com/NREL/PV_ICE) ⭐ 45 | 🐛 15 | 🌐 HTML | 📅 2026-11-30 - An open-source tool to quantify Solar Photovoltaics (PV) Energy and Mass Flows in the Circular Economy, from a Reliability and Lifetime approach.
 * [FLOWSA](https://github.com/USEPA/flowsa) ⭐ 35 | 🐛 26 | 🌐 Python | 📅 2026-01-09 - Library that attributes resource use, waste, emissions, and loss to economic sectors
@@ -166,12 +166,12 @@ Frameworks and tools that support the social pillar of sustainable finance, e.g.
 
 #### Mifos
 
-* [Fineract](https://github.com/apache/fineract/) ⭐ 2,689 | 🐛 94 | 🌐 Java | 📅 2026-12-02 - Apache Fineract: A Platform for Microfinance.
+* [Fineract](https://github.com/apache/fineract/) ⭐ 2,694 | 🐛 77 | 🌐 Java | 📅 2026-12-02 - Apache Fineract: A Platform for Microfinance.
 * [mojaloop](https://github.com/mojaloop) - Open source software for creating payment platforms that will help unbanked people access digital financial services.
 
 #### Other
 
-* [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) ⭐ 17,551 | 🐛 110 | 🌐 Zig | 📅 2026-12-01 - The distributed financial transactions database designed for mission-critical safety and performance.
+* [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) ⭐ 17,571 | 🐛 115 | 🌐 Zig | 📅 2026-12-02 - The distributed financial transactions database designed for mission-critical safety and performance.
 * [microfinance](https://github.com/MicroPyramid/micro-finance) ⭐ 94 | 🐛 2 | 🌐 Python | 📅 2026-01-20 - Free Micro Finance Software.
 * [Tazama](https://github.com/frmscoe/) - Open Source Real-Time Transaction Monitoring Software for Fraud and Money Laundering Detection.
 
@@ -206,7 +206,7 @@ This section collects *open data* sources distributing data that are relevant di
 * [openGHG](https://github.com/openghg/openghg) ⭐ 45 | 🐛 262 | 🌐 Python | 📅 2026-11-30 - A cloud platform for greenhouse gas (GHG) data analysis and collaboration.
 * [climate\_categories](https://github.com/pik-primap/climate_categories) ⭐ 17 | 🐛 7 | 🌐 Python | 📅 2026-11-23 - Commonly used codes, categories, terminologies, and nomenclatures used in climate policy analysis in a nice Python package.
 * [GHG Data](https://github.com/sphericalpm/ghgdata) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2017-10-31 - Greenhouse gas emissions data packaged for easy exploration and charting
-* [SAEF](https://github.com/guillermollopis/soma-ai-emission-factors) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Energy, CO2e and water emission factors per AI inference request, by model class and cloud region (peer reviewed; v3.0.0 CC BY 4.0)
+* [SAEF](https://github.com/guillermollopis/soma-ai-emission-factors) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-12-03 - Energy, CO2e and water emission factors per AI inference request, by model class and cloud region (peer reviewed; v3.0.0 CC BY 4.0)
 * [EDGAR](https://edgar.jrc.ec.europa.eu/emissions_data_and_maps) - European Commission Emissions Database for Global Atmospheric Research
 * [European Environment Agency](https://data.europa.eu/data/datasets/dat-2-en?locale=en) - EU Member States' greenhouse gas (GHG) emission projections
 * [EFDB](https://www.ipcc-nggip.iges.or.jp/EFDB/downloads.php) - IPCC Emission Factor Database (offline versions for MS,Apple,Linux)
@@ -216,12 +216,12 @@ This section collects *open data* sources distributing data that are relevant di
 
 ## Energy System
 
-* [electricityMap](https://github.com/electricitymap/electricitymap-contrib) ⭐ 4,056 | 🐛 88 | 🌐 Python | 📅 2026-11-30 - A real-time visualisation of the CO2 emissions of electricity consumption
-  * [electricityMap Data Sources](https://github.com/electricitymap/electricitymap-contrib/blob/master/DATA_SOURCES.md) ⭐ 4,056 | 🐛 88 | 🌐 Python | 📅 2026-11-30
-* [PyPSA](https://github.com/PyPSA/PyPSA) ⭐ 2,270 | 🐛 192 | 🌐 Python | 📅 2026-12-01 - Python for Power System Analysis: an open-source toolbox for simulating and optimizing modern energy and power systems with variable renewable generation.
+* [electricityMap](https://github.com/electricitymap/electricitymap-contrib) ⭐ 4,058 | 🐛 90 | 🌐 Python | 📅 2026-12-03 - A real-time visualisation of the CO2 emissions of electricity consumption
+  * [electricityMap Data Sources](https://github.com/electricitymap/electricitymap-contrib/blob/master/DATA_SOURCES.md) ⭐ 4,058 | 🐛 90 | 🌐 Python | 📅 2026-12-03
+* [PyPSA](https://github.com/PyPSA/PyPSA) ⭐ 2,271 | 🐛 193 | 🌐 Python | 📅 2026-12-03 - Python for Power System Analysis: an open-source toolbox for simulating and optimizing modern energy and power systems with variable renewable generation.
 * [Scafandre](https://github.com/hubblo-org/scaphandre) ⭐ 2,019 | 🐛 103 | 🌐 Rust | 📅 2026-07-19 - Energy consumption metrology agent.
 * [OEMOF](https://github.com/oemof/oemof) ⭐ 152 | 🐛 32 | 🌐 Python | 📅 2025-09-16 - Open Energy Modelling Framework - Python toolbox for energy system modelling and optimisation
-* [ETHOS.FINE](https://github.com/FZJ-IEK3-VSA/FINE) ⭐ 102 | 🐛 90 | 🌐 Python | 📅 2026-12-01 - Framework for Integrated Energy System Assessment
+* [ETHOS.FINE](https://github.com/FZJ-IEK3-VSA/FINE) ⭐ 102 | 🐛 90 | 🌐 Python | 📅 2026-12-02 - Framework for Integrated Energy System Assessment
 * [gridemissions](https://github.com/jdechalendar/gridemissions) ⭐ 43 | 🐛 8 | 🌐 Python | 📅 2024-07-25 - The tools in this repository power the visualization at energy.stanford.edu/gridemissions
 * [Fingrid Grid Signals](https://github.com/itulo/eu-nordic-open-data-mcp/tree/main/tools/fingrid-grid-signals) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - Open-source (MIT) tool for official Fingrid open data (CC BY 4.0) on the Finnish power grid: real-time CO2 emission intensity, consumption, generation, wind and solar forecasts, and low-carbon hour signals
 * [GEM](https://www.gem.wiki/Main_Page) - GEM Wiki, the shared resource on all things energy: fossil fuels, renewable energy sources, environmental impacts, and the global movement to transition to a clean energy system
@@ -239,7 +239,7 @@ This section collects *open data* sources distributing data that are relevant di
 
 Other awesome lists / resources that are more indirectly relevant for sustainable finance
 
-* [Open Sustainable Technology](https://github.com/protontypes/open-sustainable-technology#carbon-intensity-and-accounting) ⭐ 2,593 | 🐛 100 | 📅 2026-12-01 - A curated list of open technology projects to sustain a stable climate, energy supply, and natural resources
+* [Open Sustainable Technology](https://github.com/protontypes/open-sustainable-technology#carbon-intensity-and-accounting) ⭐ 2,594 | 🐛 100 | 📅 2026-12-01 - A curated list of open technology projects to sustain a stable climate, energy supply, and natural resources
 * [Awesome Fintech](https://github.com/moov-io/awesome-fintech) ⭐ 415 | 🐛 1 | 📅 2026-11-20 - A curated collection of open source fintech libraries and resources.
 * [Industrial Ecology Dashboard](https://github.com/IndEcol/Dashboard) ⭐ 175 | 🐛 0 | 📅 2026-11-27 - A collection of open source projects relevant for industrial ecology practitioners, hosted on GitHub and beyond
 * [Awesome Europe](https://github.com/GeiserX/awesome-europe) ⭐ 158 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A curated list of open source software for Europe: institutions, regulations, standards, and cross-border infrastructure
@@ -253,4 +253,4 @@ Other awesome lists / resources that are more indirectly relevant for sustainabl
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
